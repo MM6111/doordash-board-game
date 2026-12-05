@@ -1,16 +1,16 @@
 # DooRDasH
 
-**Scare vs Laugh Touchdown**: a turn-based, two-player board game in Java, adapted from Snakes and Ladders and themed on *Monsters, Inc.* A team project for CSEN 401 at the German University in Cairo, Spring 2026.
+**Scare vs Laugh Touchdown**: a turn-based, two-player board game in Java, adapted from Snakes and Ladders and themed on *Monsters, Inc.* A four-person team project for CSEN 401 at the German University in Cairo, Spring 2026.
 
-**[Case study](https://mm6111.github.io/projects/doordash/) · [Play it in the browser](https://mm6111.github.io/projects/doordash/play/) · [Gameplay guide](https://github.com/MM6111/doordash-board-game/blob/main/docs/GAMEPLAY.md)**
+**[Case study](https://mm6111.github.io/projects/doordash/) · [Play it in the browser](https://mm6111.github.io/projects/doordash/play/) · [How to play](https://mm6111.github.io/projects/doordash/#how-to-play)**
 
-Java · OOP · JavaFX · JUnit 4 · Maven
+Java · OOP · JavaFX · Maven
 
 ![The DooRDasH JavaFX game screen: the 10 by 10 board, character panels with energy bars, dice and power-up controls, and the action log.](https://github.com/MM6111/doordash-board-game/raw/main/docs/gameplay.png)
 
 ## Gameplay
 
-Two players race across a 100-cell board, collecting energy and using abilities and cards. The first to reach **cell 99, Boo's Door, with at least 1,000 energy** wins. The [gameplay guide](https://github.com/MM6111/doordash-board-game/blob/main/docs/GAMEPLAY.md) has the full rules.
+Each player picks a side, Scarer or Laugher, and gets a random monster from it. Two monsters race up a 100-cell zigzag board: doors give or take energy, conveyor belts carry you forward, contamination socks send you back, cards and power-ups change the race, and the six other monsters on the board come into play when someone lands on their cell. The first to end a turn on **cell 99, Boo's Door, with at least 1,000 energy** wins. The [case study](https://mm6111.github.io/projects/doordash/#how-to-play) explains every cell, monster type and card, with a drawing of the board.
 
 ## Classes and hierarchies
 
@@ -31,7 +31,7 @@ The game models monsters, cards and board cells as separate class families. Shar
 - **`DataLoader`** reads characters, cards and cells from CSV files.
 - **Custom exceptions** cover invalid moves, too little energy and malformed data.
 
-The engine has no JavaFX dependency, so its rules are tested on their own: **165 JUnit tests** check movement, energy changes, card effects and invalid actions, and the build runs on Windows, macOS and Linux.
+The engine has no JavaFX dependency, so its rules are tested on their own: JUnit tests check movement, energy changes, card effects and invalid actions, and the build runs on Windows, macOS and Linux.
 
 ## The JavaFX interface
 
@@ -57,6 +57,6 @@ No Java? The [browser version](https://mm6111.github.io/projects/doordash/play/)
 
 This is my copy of the team repository, [Adam-Ahmed1/doordash-board-game](https://github.com/Adam-Ahmed1/doordash-board-game), and it stays in sync with it automatically.
 
-An educational project inspired by *Monsters, Inc.* Characters, images and music belong to their owners.
+An educational project inspired by *Monsters, Inc.* Characters and images belong to their owners.
 
 Mohamed Mostafa Hassan · [Portfolio](https://mm6111.github.io) · [LinkedIn](https://www.linkedin.com/in/mm611)
